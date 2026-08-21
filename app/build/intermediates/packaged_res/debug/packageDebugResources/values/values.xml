@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="burn_edge">#FF6B4226</color>
+    <color name="parchment_base">#FFE8D5A3</color>
+    <color name="parchment_dark">#FFBFA47A</color>
+    <color name="parchment_light">#FFF5ECD5</color>
+    <color name="speckle">#FF8B7355</color>
+    <color name="wood_dark">#FF3B2508</color>
+    <color name="wood_mid">#FF5C3A14</color>
+    <string name="app_name">CoinMinder</string>
+    <style name="Theme.CoinMinder" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/wood_dark</item>
+        <item name="android:statusBarColor">@color/wood_dark</item>
+        <item name="android:navigationBarColor">@color/wood_dark</item>
+    </style>
+</resources>

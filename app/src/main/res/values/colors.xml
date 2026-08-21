@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wood_dark">#FF3B2508</color>
+    <color name="wood_mid">#FF5C3A14</color>
+    <color name="parchment_base">#FFE8D5A3</color>
+    <color name="parchment_light">#FFF5ECD5</color>
+    <color name="parchment_dark">#FFBFA47A</color>
+    <color name="burn_edge">#FF6B4226</color>
+    <color name="speckle">#FF8B7355</color>
+</resources>

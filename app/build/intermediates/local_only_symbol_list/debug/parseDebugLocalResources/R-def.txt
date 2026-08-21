@@ -1,0 +1,11 @@
+R_DEF: Internal format may change without notice
+local
+color burn_edge
+color parchment_base
+color parchment_dark
+color parchment_light
+color speckle
+color wood_dark
+color wood_mid
+string app_name
+style Theme.CoinMinder
