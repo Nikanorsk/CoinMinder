@@ -1,0 +1,10 @@
+com.coinminder.app:layout/activity_main = 0x7f040000
+com.coinminder.app:string/app_name = 0x7f050000
+com.coinminder.app:id/paper = 0x7f030001
+com.coinminder.app:style/Theme.CoinMinder = 0x7f060000
+com.coinminder.app:string/coin_description = 0x7f050001
+com.coinminder.app:id/coin = 0x7f030000
+com.coinminder.app:drawable/$coin__0 = 0x7f020000
+com.coinminder.app:drawable/$coin__1 = 0x7f020001
+com.coinminder.app:drawable/coin = 0x7f020002
+com.coinminder.app:color/paper = 0x7f010000

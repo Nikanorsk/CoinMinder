@@ -1,0 +1,1 @@
+# CoinMinder proguard rules

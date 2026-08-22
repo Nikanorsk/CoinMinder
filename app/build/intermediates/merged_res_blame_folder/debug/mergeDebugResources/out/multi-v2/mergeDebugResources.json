@@ -1,0 +1,55 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.coinminder.app-debug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\Blagojce\\Desktop\\CoinMinder\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "39",
+                        "endOffsets": "90"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Blagojce\\Desktop\\CoinMinder\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,103",
+                        "endColumns": "47,60",
+                        "endOffsets": "98,159"
+                    },
+                    "to": {
+                        "startLines": "3,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "95,143",
+                        "endColumns": "47,60",
+                        "endOffsets": "138,199"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Blagojce\\Desktop\\CoinMinder\\app\\src\\main\\res\\values\\themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "409"
+                    },
+                    "to": {
+                        "startLines": "5",
+                        "startColumns": "4",
+                        "startOffsets": "204",
+                        "endLines": "10",
+                        "endColumns": "12",
+                        "endOffsets": "558"
+                    }
+                }
+            ]
+        }
+    ]
+}

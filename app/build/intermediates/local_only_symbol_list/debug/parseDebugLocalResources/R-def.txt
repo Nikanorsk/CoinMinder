@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+color paper
+drawable coin
+id coin
+id paper
+layout activity_main
+string app_name
+string coin_description
+style Theme.CoinMinder
